@@ -27,9 +27,9 @@ dbname: berlin <br>
 schema: ohdm <br>
 
 6. Run the following commands: 
-*  java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -o _yourOSMfile.osm_ -i intermediate_parameter.txt
-* java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -i intermediate_parameter.txt -d ohdm_parameter.txt
-* java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt
+*  `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -o _yourOSMfile.osm_ -i intermediate_parameter.txt`
+* `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -i intermediate_parameter.txt -d ohdm_parameter.txt`
+* `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
 
 The geoserverrendering schema should now be filled with 12 Tables. Your directory should now have 2 more Folders named css and symbols.
 
@@ -54,3 +54,20 @@ Verify that the version number in the filename corresponds to the version of Geo
 2. Extract the contents of the archive into the WEB-INF/lib directory in Geoserver. Make sure do not create any sub-directories during the extraction process.
 3. Restart Geoserver
 If installation was successful, you will see a new CSS entry in the Styles editor dropdown menu.
+
+## Geoserver Configuration
+You could configure the Server via the files in the directory. It is advised to use the Web-Interface so we will use it instead.
+To Log in the standard username is "admin" and the standard password is "geoserver".
+1. Create a new Workspace
+* Chose any name
+* nameroom URI: http://geoserver.org/name
+2. Add a new DataStorage 
+* Chose PostGIS - PostGIS Database
+* Chose your Workspace
+* Chose any name as your DataSource
+* Set Connection Parameters as follows: 
+
+3. Add new Style
+* Chose your workspace
+* Chose CSS format in format Dropdown Menu
+* Pick a CSS Style out of the css Folder created after `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
