@@ -71,4 +71,4 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 3. Add new Style
 * Chose your workspace
 * Chose CSS format in format Dropdown Menu
-* Load a CSS Style out of the css Folder created after `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` the name should fill out itself _(if the css folder is empty you can download them seperately [here](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
+* Load a CSS Style out of the css Folder created after `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`, the name should fill out itself _(if the css folder is empty you can download them seperately [here](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
