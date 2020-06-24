@@ -47,3 +47,11 @@ you may need to make yourself the owner of the directory with `sudo chown -R USE
 8. Use the command sh startup.sh to start the server
 
 _Note: If the "adresse is already in use" Exception is thrown the standard Jetty port 8080 is already in use. Change it by navigating to the /geoserverver directory and edit the start.ini file with `nano start.ini`. Now search the Port 8080 and change it to a open Port_.
+
+9. Installing the Geoserver CSS extension
+    [here](https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip) 
+https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip
+Verify that the version number in the filename corresponds to the version of Geoserver you are running 
+Extract the contents of the archive into the WEB-INF/lib directory in Geoserver. Make sure do not create any sub-directories during the extraction process.
+Restart Geoserver
+If installation was successful, you will see a new CSS entry in the Styles editor dropdown menu.
