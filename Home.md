@@ -37,7 +37,7 @@ If these folders were not created or are empty you can download them seperately 
 
 ## Setting up Geoserver
 ### Installing Geoserver
-1. Download the latest Geoserver Platform Independent Binary [here](http://geoserver.org/release/stable/) 
+1. Download the latest Geoserver Platform Independent Binary [http://geoserver.org/release/stable/](http://geoserver.org/release/stable/) 
 2. Unzip the archive 
 3. Set the JAVA_HOME variable to JRE (not JDK) 1.8 (atleast Java 8)
 4. Navigate to your Geoserver directory
@@ -50,7 +50,7 @@ you may need to make yourself the owner of the directory with `sudo chown -R USE
 _Note: If the "adresse is already in use" Exception is thrown the standard Jetty port 8080 is already in use. Change it by navigating to the /geoserverver directory and edit the start.ini file with `nano start.ini`. Now search the Port 8080 and change it to a open Port_.
 
 ### Installing the Geoserver CSS extension
-1. Download the Geoserver CSS extension [https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip](https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip) 
+1. Download the Geoserver CSS extension [https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip](https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip) <br>
 Verify that the version number in the filename corresponds to the version of Geoserver you are running 
 2. Extract the contents of the archive into the WEB-INF/lib directory in Geoserver. Make sure do not create any sub-directories during the extraction process.
 3. Restart Geoserver
@@ -61,23 +61,23 @@ You could configure the Server via the files in the directory. It is advised to 
 To Log in the standard username is "admin" and the standard password is "geoserver".
 1. Create a new Workspace
 * Click on "Worspaces" on the very left
-* Chose any name
+* Choose any name
 * nameroom URI: http://geoserver.org/name
 * Save the changes
 2. Add a new DataStorage 
 * Click on "Data Storages" on the very left
-* Chose PostGIS - PostGIS Database
-* Chose your Workspace
-* Chose any name as your DataSource
+* Choose PostGIS - PostGIS Database
+* Choose your Workspace
+* Choose any name as your DataSource
 * Set Connection Parameters as follows: 
 * Save the changes
 
 3. Add new Style <br><br>
-_If you are accesing the Geoserver from a remote PC you can use the Web-Interface (advised):_
+_If you are accessing the Geoserver from a remote PC you can use the Web-Interface (advised):_
 * Click on "Styles" on the very left
-* Chose your workspace
-* Chose CSS format in format Dropdown Menu
-* Load a CSS Style out of the css Folder created after `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`, the name should fill out itself _(if the css folder is empty you can download them seperately [here](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
+* Choose your workspace
+* Choose CSS format in the format Dropdown Menu
+* Load a CSS Style out of the css folder created after `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`, the name will fill out itself _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
 * Save the changes <br> <br>
 _Alternatively:_
 * Copy the CSS files created in "Setting up the DB" into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys.
@@ -86,8 +86,8 @@ _Alternatively:_
 4. Add Layers
 * Click on "Layer" on the very left
 * Add a new Layer
-* Chose Layer with Nameroom and Prefix
-* Chose a not yet published Style
+* Choose Layer with Nameroom and Prefix
+* Choose a not yet published Style
 * In "Data" Section scroll down to "Coordinate Reference System" Section. Make sure it its EPSG:3857, if not make sure you added the correct DB in step "2. Add a new DataStorage". If it still isn't showing the correct Reference System setting up the Database in step "Setting up th DB" went wrong.
 * Scroll down to "Bounding Boxes" Section. Click "Compute from SRS" (might be CRS instead). After that click "Compute from native Bounds".
 * Navigate to "Publishing" Section at the very top. Scroll down to "Layer Settings". Change the Default Style from Generics to the corresponding Style of the Layer.
@@ -97,7 +97,7 @@ _Alternatively:_
 5. Add Group-Layer
 * Click on "Group-Layer" on the very left
 * Add a new Group-Layer
-* Name it and chose your workspace
+* Name it and choose your workspace
 * Add your Layers and put them in the following order: 
 ![](https://github.com/robertd99/GeoserverOHDM/blob/master/Layerreihenfolge.jpg)
 * Click "Generate Bounds from CRS"
