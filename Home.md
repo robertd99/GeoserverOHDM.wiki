@@ -62,13 +62,22 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 1. Create a new Workspace
 * Chose any name
 * nameroom URI: http://geoserver.org/name
+* Save the changes
 2. Add a new DataStorage 
 * Chose PostGIS - PostGIS Database
 * Chose your Workspace
 * Chose any name as your DataSource
 * Set Connection Parameters as follows: 
+* Save the changes
 
 3. Add new Style
 * Chose your workspace
 * Chose CSS format in format Dropdown Menu
 * Load a CSS Style out of the css Folder created after `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`, the name should fill out itself _(if the css folder is empty you can download them seperately [here](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
+* Save the changes
+
+4. Add Layers
+* Add a new Layer
+* Chose Layer with Nameroom and Prefix
+* Chose a not yet published Style
+* in Data Section scroll down to Coordinate Reference System Section. Make sure it its EPSG:3857, if not make sure you added the correct DB in step "2. Add a new DataStorage". If it still isn't showing the correct Reference System setting up the Database in step "Setting up th DB" went wrong.
