@@ -50,7 +50,6 @@ _Note: If the "adresse is already in use" Exception is thrown the standard Jetty
 
 ### Installing the Geoserver CSS extension
 1. Download the Geoserver CSS extension [here](https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip) 
-https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip
 Verify that the version number in the filename corresponds to the version of Geoserver you are running 
 2. Extract the contents of the archive into the WEB-INF/lib directory in Geoserver. Make sure do not create any sub-directories during the extraction process.
 3. Restart Geoserver
