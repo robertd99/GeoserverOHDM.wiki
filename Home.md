@@ -3,7 +3,7 @@ GeoServer is an open source server for sharing geospatial data. This Wiki is a g
 
 ## Requirements
 *  PostGis Database with hstore extension
-* create the schemas "intermediate", "ohdm" and "geoserverrendering" [they dont have to have these names but its advised to do so]
+* create the schemas "intermediate", "ohdm" and "geoserverrendering" [you can name them however you want but for demonstrative purposes we use those]
 
 ## Setting up the DB
 These steps are needed to create a database out of osm files with which we can work with
