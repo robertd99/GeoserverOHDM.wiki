@@ -26,5 +26,10 @@ pwd: 1234 <br>
 dbname: berlin <br>
 schema: ohdm <br>
 
-6.
+6. Run the following commands: 
+*  java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -o _yourOSMfile.osm_ -i intermediate_parameter.txt
+* java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -i intermediate_parameter.txt -d ohdm_parameter.txt
+* java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt
+
+The geoserverrendering schema should now be filled with 12 Tables.
 
