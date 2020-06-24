@@ -33,3 +33,17 @@ schema: ohdm <br>
 
 The geoserverrendering schema should now be filled with 12 Tables.
 
+
+## Setting up Geoserver
+### Installing Geoserver and required Extensions
+1. Download the latest Geoserver Platform Independent Binary [here](http://geoserver.org/release/stable/) 
+2. Unzip the archive 
+3. Set the JAVA_HOME variable to JRE (not JDK) 1.8 (atleast Java 8)
+4. Navigate to your Geoserver directory
+5. Get your Geoserver directory path with `echo "$PWD"`
+6. Set your GEOSERVER_HOME variable to your Geoserver directory path with `export GEOSERVER_HOME=<yourGeoserverPath>` <br>
+you may need to make yourself the owner of the directory with `sudo chown -R USER_NAME <yourGeoserverPath>`
+7. Navigate to the /bin folder
+8. Use the command sh startup.sh to start the server
+
+_Note: If the "adresse is already in use" Exceptions gets thrown the standard Jetty port 8080 is already in use. Change it by navigating to the /geoserverver directory and edit the start.ini file with `nano start.ini`. Now search the Port 8080 and change it to a open Port
