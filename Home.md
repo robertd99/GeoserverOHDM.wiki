@@ -70,11 +70,15 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 * Set Connection Parameters as follows: 
 * Save the changes
 
-3. Add new Style
+3. Add new Style <br><br>
+_If you are accesing the Geoserver from a remote PC you can use the Web-Interface (advised):_
 * Chose your workspace
 * Chose CSS format in format Dropdown Menu
 * Load a CSS Style out of the css Folder created after `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`, the name should fill out itself _(if the css folder is empty you can download them seperately [here](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
-* Save the changes
+* Save the changes <br> <br>
+_Alternatively:_
+* Copy the CSS files created in "Setting up the DB" into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys.
+
 
 4. Add Layers
 * Add a new Layer
