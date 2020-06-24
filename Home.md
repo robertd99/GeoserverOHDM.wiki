@@ -31,7 +31,7 @@ schema: ohdm <br>
 * java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -i intermediate_parameter.txt -d ohdm_parameter.txt
 * java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt
 
-The geoserverrendering schema should now be filled with 12 Tables.
+The geoserverrendering schema should now be filled with 12 Tables. Your directory should now have 2 more Folders named css and symbols.
 
 
 ## Setting up Geoserver
