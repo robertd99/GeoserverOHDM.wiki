@@ -6,7 +6,7 @@ GeoServer is an open source server for sharing geospatial data. This Wiki is a g
 
 ## Setting up the DB
 These steps are needed to create a database out of osm files with which we can work with.
-We recommend to put all files in the same directory
+We recommend putting all files in the same directory
 1. Create the schemas "intermediate", "ohdm" and "geoserverrendering" [you can name them however you want but for demonstration purposes we use those]
 2. Download the latest Version of the OHDMConverterTool [https://github.com/OpenHistoricalDataMap/OSMImportUpdate](https://github.com/OpenHistoricalDataMap/OSMImportUpdate)
 3. Download any OSM File which you want to convert
@@ -39,7 +39,7 @@ If these folders were not created or are empty you can download them seperately 
 ### Installing Geoserver
 1. Download the latest Geoserver Platform Independent Binary [http://geoserver.org/release/stable/](http://geoserver.org/release/stable/) 
 2. Unzip the archive 
-3. Set the JAVA_HOME variable to JRE (not JDK) 1.8 (atleast Java 8)
+3. Set the JAVA_HOME variable to JRE (not JDK) 1.8 (at least Java 8)
 4. Navigate to your Geoserver directory
 5. Get your Geoserver directory path with `echo "$PWD"`
 6. Set your GEOSERVER_HOME variable to your Geoserver directory path with `export GEOSERVER_HOME=<yourGeoserverPath>` <br>
@@ -47,7 +47,7 @@ you may need to make yourself the owner of the directory with `sudo chown -R USE
 7. Navigate to the /bin folder
 8. Use the command sh startup.sh to start the server
 
-_Note: If the "adresse is already in use" Exception is thrown the standard Jetty port 8080 is already in use. Change it by navigating to the /geoserverver directory and edit the start.ini file with `nano start.ini`. Now search the Port 8080 and change it to a open Port_.
+_Note: If the "Address is already in use" Exception is thrown the standard Jetty port 8080 is already in use. Change it by navigating to the /geoserverver directory and edit the start.ini file with `nano start.ini`. Now search the Port 8080 and change it to a open Port_.
 
 ### Installing the Geoserver CSS extension
 1. Download the Geoserver CSS extension [https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip](https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip) <br>
@@ -60,7 +60,7 @@ If installation was successful, you will see a new CSS entry in the Styles edito
 You could configure the Server via the files in the directory. It is advised to use the Web-Interface so we will use it instead.
 To Log in the standard username is "admin" and the standard password is "geoserver".
 1. Create a new Workspace
-* Click on "Worspaces" on the very left
+* Click on "Workspaces" on the very left
 * Choose any name
 * nameroom URI: http://geoserver.org/name
 * Save the changes
