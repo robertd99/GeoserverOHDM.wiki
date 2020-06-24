@@ -80,4 +80,14 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 * Add a new Layer
 * Chose Layer with Nameroom and Prefix
 * Chose a not yet published Style
-* in Data Section scroll down to Coordinate Reference System Section. Make sure it its EPSG:3857, if not make sure you added the correct DB in step "2. Add a new DataStorage". If it still isn't showing the correct Reference System setting up the Database in step "Setting up th DB" went wrong.
+* In "Data" Section scroll down to "Coordinate Reference System" Section. Make sure it its EPSG:3857, if not make sure you added the correct DB in step "2. Add a new DataStorage". If it still isn't showing the correct Reference System setting up the Database in step "Setting up th DB" went wrong.
+* Scroll down to "Bounding Boxes" Section. Click "Compute from SRS" (might be CRS instead). After that click "Compute from native Bounds".
+* Navigate to "Publishing" Section at the very top. Scroll down to "Layer Settings". Change the Default Style from Generics to the corresponding Style of the Layer.
+* Navigate to "Dimensions" Section at the very top. Under Time check the box "activate". Choose Attribute: valid_since, End Attribute: valid_until, Presentaion: List, Default value: Select in-built method to select the value.
+* Repeat those steps for all the Styles/Layers
+
+5. Add Group-Layer
+* Add a new Group-Layer
+* Name it and chose your workspace
+* Add your Layers and put them in the following order: 
+
