@@ -60,10 +60,12 @@ If installation was successful, you will see a new CSS entry in the Styles edito
 You could configure the Server via the files in the directory. It is advised to use the Web-Interface so we will use it instead.
 To Log in the standard username is "admin" and the standard password is "geoserver".
 1. Create a new Workspace
+* Click on "Worspaces" on the very left
 * Chose any name
 * nameroom URI: http://geoserver.org/name
 * Save the changes
 2. Add a new DataStorage 
+* Click on "Data Storages" on the very left
 * Chose PostGIS - PostGIS Database
 * Chose your Workspace
 * Chose any name as your DataSource
@@ -72,6 +74,7 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 
 3. Add new Style <br><br>
 _If you are accesing the Geoserver from a remote PC you can use the Web-Interface (advised):_
+* Click on "Styles" on the very left
 * Chose your workspace
 * Chose CSS format in format Dropdown Menu
 * Load a CSS Style out of the css Folder created after `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`, the name should fill out itself _(if the css folder is empty you can download them seperately [here](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
@@ -81,6 +84,7 @@ _Alternatively:_
 
 
 4. Add Layers
+* Click on "Layer" on the very left
 * Add a new Layer
 * Chose Layer with Nameroom and Prefix
 * Chose a not yet published Style
@@ -91,6 +95,7 @@ _Alternatively:_
 * Repeat those steps for all the Styles/Layers
 
 5. Add Group-Layer
+* Click on "Group-Layer" on the very left
 * Add a new Group-Layer
 * Name it and chose your workspace
 * Add your Layers and put them in the following order: 
