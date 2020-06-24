@@ -96,5 +96,6 @@ _Alternatively:_
 * Add your Layers and put them in the following order: 
 ![](https://github.com/robertd99/GeoserverOHDM/blob/master/Layerreihenfolge.jpg)
 * Click "Generate Bounds from CRS"
+* Save changes
 
 
