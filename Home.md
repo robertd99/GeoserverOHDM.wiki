@@ -94,4 +94,5 @@ _Alternatively:_
 * Add a new Group-Layer
 * Name it and chose your workspace
 * Add your Layers and put them in the following order: 
+![](https://github.com/robertd99/GeoserverOHDM/blob/master/Layerreihenfolge.jpg)
 
