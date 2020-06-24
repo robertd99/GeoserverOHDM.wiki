@@ -46,4 +46,4 @@ you may need to make yourself the owner of the directory with `sudo chown -R USE
 7. Navigate to the /bin folder
 8. Use the command sh startup.sh to start the server
 
-_Note: If the "adresse is already in use" Exceptions gets thrown the standard Jetty port 8080 is already in use. Change it by navigating to the /geoserverver directory and edit the start.ini file with `nano start.ini`. Now search the Port 8080 and change it to a open Port
+_Note: If the "adresse is already in use" Exceptions gets thrown the standard Jetty port 8080 is already in use. Change it by navigating to the /geoserverver directory and edit the start.ini file with `nano start.ini`. Now search the Port 8080 and change it to a open Port_
