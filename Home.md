@@ -35,7 +35,7 @@ The geoserverrendering schema should now be filled with 12 Tables.
 
 
 ## Setting up Geoserver
-### Installing Geoserver and required Extensions
+### Installing Geoserver
 1. Download the latest Geoserver Platform Independent Binary [here](http://geoserver.org/release/stable/) 
 2. Unzip the archive 
 3. Set the JAVA_HOME variable to JRE (not JDK) 1.8 (atleast Java 8)
@@ -48,8 +48,8 @@ you may need to make yourself the owner of the directory with `sudo chown -R USE
 
 _Note: If the "adresse is already in use" Exception is thrown the standard Jetty port 8080 is already in use. Change it by navigating to the /geoserverver directory and edit the start.ini file with `nano start.ini`. Now search the Port 8080 and change it to a open Port_.
 
-9. Installing the Geoserver CSS extension
-    [here](https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip) 
+### Installing the Geoserver CSS extension
+    * Download the Geoserver CSS extension [here](https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip) 
 https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip
 Verify that the version number in the filename corresponds to the version of Geoserver you are running 
 Extract the contents of the archive into the WEB-INF/lib directory in Geoserver. Make sure do not create any sub-directories during the extraction process.
