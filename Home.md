@@ -8,7 +8,7 @@ GeoServer is an open source server for sharing geospatial data. This Wiki is a g
 These steps are needed to create a database out of osm files with which we can work with.
 We recommend to put all files in the same directory
 1. Create the schemas "intermediate", "ohdm" and "geoserverrendering" [you can name them however you want but for demonstration purposes we use those]
-2. Download the latest Version of the OHDMConverterTool [here](https://github.com/OpenHistoricalDataMap/OSMImportUpdate)
+2. Download the latest Version of the OHDMConverterTool [https://github.com/OpenHistoricalDataMap/OSMImportUpdate](https://github.com/OpenHistoricalDataMap/OSMImportUpdate)
 3. Download any OSM File which you want to convert
 4. Create the files "intermediate_parameter.txt", "ohdm_parameter.txt" and "geoserverrendering_parameter.txt" <br>
 5. Configurate the parameter files as shown: <br> <br>
