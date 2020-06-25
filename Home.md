@@ -116,7 +116,7 @@ You should now be able to render your map. You can preview it in the "Layer-Prev
 
 ## Configuring OpenLayers 
 To integrate the rendered pictures into your OpenLayers application and activate time sensitive rendering you need to make sure
-* your map has the correct projection: add `projection : 'EPSG:3857'` to your ol.Map and ol.View
+* your map has the correct projection: add `projection: 'EPSG:3857'` to your ol.Map and ol.View
 * configure your Layer Tile as follows: 
 <pre>
 var your_tile_name = new ol.layer.Tile({
@@ -150,7 +150,7 @@ The time parameter has to follow these rules: https://docs.geoserver.org/stable/
 This step is optional. Cacheing time sensitive can lead to huge amounts of Data so limiting the Disk Quota is advised.
 1. Navigate to Disk Quota Tab
 2. Click "enable Disk Quota"
-3. Chose the maximum size the cache is allowed to have
+3. Chose the maximum size the cache can have
 
 ### Activate Cacheing in Group-Layer
 1. Navigate to your Group-Layer
