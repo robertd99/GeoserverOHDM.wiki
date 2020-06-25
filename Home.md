@@ -175,7 +175,7 @@ var tileGrid = new ol.tilegrid.TileGrid({
 });
 </pre>
 <br>
-The Tile now has to implement the Gridset and Extent we just defined. To tell Geoserver that you want to use the cache you **NEED TO INCLUDE 'TILED':'TRUE'** Parameter. How it should look like:
+The Tile now has to implement the Gridset and Extent we just defined. To tell Geoserver that you want to use the cache **you** **NEED TO INCLUDE 'TILED':'TRUE'** Parameter. How it should look like:
 <pre>
 var your_tile_name = new ol.layer.Tile({
 	source: new ol.source.TileWMS({
@@ -199,5 +199,5 @@ If the request URL made by OpenLayers is not 256 x 256 in width in height, OpenL
 To make sure OpenLayers makes the correct sized tile request add `pixelRatio: 1` to your ol.Map.
 For further Troublehsooting check: https://docs.geoserver.org/stable/en/user/geowebcache/troubleshooting.html
 
-If everything works you should now receive Responses with further information. Your Response-Header `geowebcache-cache-result:` tells you your Tile was processed by the WebCache if the response is HIT. A Miss without a reason means the tile had to be rendered. If you make the same request again the Tile should be a HIT. A miss with a reason should help you and give information fix the issue.
+If everything works you should now receive Responses with further information. Your Response-Header `geowebcache-cache-result:` tells you your Tile was processed by the WebCache if the response is HIT. A MISS without a reason means the tile had to be rendered. If you make the same request again the Tile should be a HIT. A MISS with a reason should help you and give information fix the issue.
 
