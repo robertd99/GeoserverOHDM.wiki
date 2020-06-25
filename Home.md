@@ -114,7 +114,7 @@ To integrate the rendered pictures into your OpenLayers application and activate
 <pre>
 var your_tile_name = new ol.layer.Tile({
 	source: new ol.source.TileWMS({
-		url: 'http://yourServer/geoserver/yourWorskspace/wms',
+		url: 'http://yourServerURL/geoserver/yourWorskspace/wms',
 		params: {
 			'LAYERS': 'yourWorkspace:yourGroupLayer',
 			'FORMAT': 'image/png',
@@ -158,3 +158,41 @@ This step is optional. Cacheing time sensitive can lead to huge amounts of Data 
 _Note: The Cache is now activated. The Layer Preview integrated in Geoserver is not able to make use of it. To make valid calls so the GeoWebCache responds you need to configure your own OpenLayers application. You can however already see and Seed your via the URL: http://yourSever/geoserver/gwc/demo . The cache is located in your /geoserver/data_dir/gwc/yourWorkspace directory._
 
 ### Configuring OpenLayers
+To allow for cacheing and accesing the cache with a request, the GridSets of your OpenLayers and the Cache have to align.
+We configured the cache to have a height x width of 256x256 with the Gridset EPSG:3857. To make sure the OpenLayer request aligns with that configuration add the following lines of code to your Tile script:
+<pre>
+var projExtent = ol.proj.get('EPSG:3857').getExtent();
+var startResolution = ol.extent.getWidth(projExtent) / 256; 
+	console.log("startResolution:", startResolution);
+var resolutions = new Array(<yourZoomLevelsCount>);
+for (var i = 0, ii = resolutions.length; i < ii; ++i) {
+    resolutions[i] = startResolution / Math.pow(2, i);
+}
+var tileGrid = new ol.tilegrid.TileGrid({        
+	extent: projExtent,
+    resolutions: resolutions.slice(1),
+    tileSize: [256, 256]
+});
+</pre>
+<br>
+The Tile now has to implement the Gridset and Extent we just defined. To tell Geoserver that we want to use the cache we need to add the Parameter 'TILED':'TRUE'. How it should look like:
+<pre>
+var your_tile_name = new ol.layer.Tile({
+	source: new ol.source.TileWMS({
+		url: 'http://yourServerUrl/geoserver/yourWorkspace/wms',
+		params: {
+			'TILED':'TRUE',
+			'LAYERS': 'yourWorkspace:yourGroupLayer',
+			'FORMAT': 'image/png',
+			'VERSION': '1.1.1',
+			'TIME': time,
+			'TRANSPARENT': 'true'
+				
+		},
+		serverType: 'geoserver',
+		tileGrid : tileGrid
+	}),
+	extent: projExtent
+});
+</pre>
+
