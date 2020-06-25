@@ -33,7 +33,7 @@ schema: ohdm <br>
 * `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
 
 The geoserverrendering schema should now be filled with 12 Tables. Your directory should now have 2 more Folders named css and symbols.
-If these folders were not created or are empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources)
+If these folders were not created or are empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources).
 
 
 ## Setting up Geoserver
