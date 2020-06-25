@@ -71,6 +71,13 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 * Choose your Workspace
 * Choose any name as your DataSource
 * Set Connection Parameters as follows: 
+host: yourServerURL (usually localhost)
+port: yourPGport
+database: yourDBname
+schema: yourSchemaName (we used geoserverrendering in this example)
+user: yourPGusername
+passwd: yourPGpassword
+
 * Save the changes
 
 ### 3. Add new Styles <br><br>
