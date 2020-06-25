@@ -175,7 +175,7 @@ var tileGrid = new ol.tilegrid.TileGrid({
 });
 </pre>
 <br>
-The Tile now has to implement the Gridset and Extent we just defined. To tell Geoserver that you want to use the cache you **NEED TO INCLUDE 'TILED':'TRUE**. How it should look like:
+The Tile now has to implement the Gridset and Extent we just defined. To tell Geoserver that you want to use the cache you **NEED TO INCLUDE 'TILED':'TRUE'** Parameter. How it should look like:
 <pre>
 var your_tile_name = new ol.layer.Tile({
 	source: new ol.source.TileWMS({
