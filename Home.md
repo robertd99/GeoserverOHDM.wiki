@@ -155,6 +155,6 @@ This step is optional. Cacheing time sensitive can lead to huge amounts of Data 
 7. For standard value fill in a date which will be called if the URL had no time parameter
 8. For the Regular expression fill in the following expression: `[0-9]{4}\-[0-9]{1,2}\-[0-9]{1,2}[T]{1}[0-9]{1,2}\:[0-9]{1,2}\:[0-9]{1,2}\.[0-9]{1,3}[Z]{1}` it is a simple expression which allows simple time request with `yyyy-MM-ddThh:mm:ss.SSSZ`pattern
 
-_Note: The Cache is now activated. The Layer Preview integrated in Geoserver is not able to make use of it. To make valid calls so the GeoWebCache responds you need to configure your own OpenLayers application. You can however already see and Seed your map here: http://yourSever/geoserver/gwc/demo . The cache is located in your /geoserver/data_dir/gwc/yourWorkspace directory._
+_Note: The Cache is now activated. The Layer Preview integrated in Geoserver is not able to make use of it. To make valid calls so the GeoWebCache responds you need to configure your own OpenLayers application. You can however already see and Seed your via the URL: http://yourSever/geoserver/gwc/demo . The cache is located in your /geoserver/data_dir/gwc/yourWorkspace directory._
 
 ### Configuring OpenLayers
