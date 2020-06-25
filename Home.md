@@ -62,8 +62,8 @@ You could configure the Server via the files in the directory. It is advised to 
 To Log in the standard username is "admin" and the standard password is "geoserver".
 1. Create a new Workspace
 * Click on "Workspaces" on the very left
-* Choose any name
-* nameroom URI: http://geoserver.org/name
+* Choose any Workspacename
+* nameroom URI: http://geoserver.org/yourWorkspacename
 * Save the changes
 2. Add a new DataStorage 
 * Click on "Data Storages" on the very left
