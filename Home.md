@@ -74,7 +74,7 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 host: yourServerURL (usually localhost)<br>
 port: yourPGport<br>
 database: yourDBname<br>
-schema: yourSchemaName (we used geoserverrendering in this example)<br>
+schema: yourSchemaName (it is important to use the geoserverrendering schema)<br>
 user: yourPGusername<br>
 passwd: yourPGpassword<br>
 
