@@ -186,8 +186,7 @@ var your_tile_name = new ol.layer.Tile({
 			'FORMAT': 'image/png',
 			'VERSION': '1.1.1',
 			'TIME': time,
-			'TRANSPARENT': 'true'
-				
+			'TRANSPARENT': 'true'		
 		},
 		serverType: 'geoserver',
 		tileGrid : tileGrid
