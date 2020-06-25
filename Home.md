@@ -131,17 +131,26 @@ The time parameter has to follow these rules: https://docs.geoserver.org/stable/
 
 ## Activate Time Sensitive Cacheing
 ### Create a new Gridset
-1. Add new Gridset
-2. Name it EPSG:3857
-3. Search for the Coordinate Reference System EPSG:3857
-4. Click "Compute from maximum extent of CRS"
-5. Set tile widht and height to 256
-6. Add as many Zoom levels as you want to cache. They Scale wil compute itself automatically.
+1. Navigate t Gridset Tab
+2. Add new Gridset
+3. Name it EPSG:3857
+4. Search for the Coordinate Reference System EPSG:3857
+5. Click "Compute from maximum extent of CRS"
+6. Set tile widht and height to 256
+7. Add as many Zoom levels as you want to cache. They Scale wil compute itself automatically.
 
 ### Limit Disk Quota
 This step is optional. Cacheing time sensitive can lead to huge amounts of Data so limiting the Disk Quota is advised.
-1. Click "enable Disk Quota"
-2. Chose the maximum size the cache is allowed to have
+1. Navigate to Disk Quota Tab
+2. Click "enable Disk Quota"
+3. Chose the maximum size the cache is allowed to have
 
 ### Activate Cacheing in Group-Layer
-
+1. Navigate to your Group-Layer
+2. Navigate to Tile Caching at the very top
+3. Click "Enable direct integration with GeoServer WMS"
+4. Scroll down to "GridSet" Section. Add the EPSG:3857 Gridset. You can remove the others.
+5. Chose Min/Max for published and cached Zoom levels
+6. To add Time filter press on "Add Filter" and chose TIME and Regular expression
+7. For standard value fill in a date which will be called if the URL had no time parameter
+8. For the Regular expression fill in the following expression: `[0-9]{4}\-[0-9]{1,2}\-[0-9]{1,2}[T]{1}[0-9]{1,2}\:[0-9]{1,2}\:[0-9]{1,2}\.[0-9]{1,3}[Z]{1}` it is a simple expression which allows simple time reuqest with `yyyy-MM-ddThh:mm:ss.SSSZ`pattern
