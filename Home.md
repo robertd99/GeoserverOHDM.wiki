@@ -70,13 +70,13 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 * Choose PostGIS - PostGIS Database
 * Choose your Workspace
 * Choose any name as your DataSource
-* Set Connection Parameters as follows: 
-host: yourServerURL (usually localhost)
-port: yourPGport
-database: yourDBname
-schema: yourSchemaName (we used geoserverrendering in this example)
-user: yourPGusername
-passwd: yourPGpassword
+* Set Connection Parameters as follows: <br>
+host: yourServerURL (usually localhost)<br>
+port: yourPGport<br>
+database: yourDBname<br>
+schema: yourSchemaName (we used geoserverrendering in this example)<br>
+user: yourPGusername<br>
+passwd: yourPGpassword<br>
 
 * Save the changes
 
