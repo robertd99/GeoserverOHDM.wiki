@@ -127,3 +127,6 @@ var your_tile_name = new ol.layer.Tile({
 });
 </pre>
 The time parameter has to follow these rules: https://docs.geoserver.org/stable/en/user/services/wms/time.html
+
+
+## Activate Time Sensitive Cacheing and OpenLayer integration
