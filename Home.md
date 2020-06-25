@@ -173,7 +173,7 @@ We configured the cache to have a height x width of 256x256 with the Gridset EPS
 var projExtent = ol.proj.get('EPSG:3857').getExtent();
 var startResolution = ol.extent.getWidth(projExtent) / 256; 
 	console.log("startResolution:", startResolution);
-var resolutions = new Array(yourZoomLevelsCount);
+var resolutions = new Array(18); // 18 is the count of our Zoomlevels, might be different for you
 for (var i = 0, ii = resolutions.length; i < ii; ++i) {
     resolutions[i] = startResolution / Math.pow(2, i);
 }
