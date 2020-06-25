@@ -60,12 +60,12 @@ If installation was successful, you will see a new CSS entry in the Styles edito
 ## Geoserver Configuration
 You could configure the Server via the files in the directory. It is advised to use the Web-Interface so we will use it instead.
 To Log in the standard username is "admin" and the standard password is "geoserver".
-### 1. Create a new Workspace
+### Create a new Workspace
 * Click on "Workspaces" on the very left
 * Choose any Workspacename
 * nameroom URI: http://geoserver.org/yourWorkspacename
 * Save the changes
-### 2. Add a new DataStorage 
+### Add a new DataStorage 
 * Click on "Data Storages" on the very left
 * Choose PostGIS - PostGIS Database
 * Choose your Workspace
@@ -80,7 +80,7 @@ passwd: yourPGpassword<br>
 
 * Save the changes
 
-### 3. Add new Styles <br><br>
+### Add new Styles <br>
 _If you are accessing the Geoserver from a remote Computer and do not have acces to the CSS files you can download them onto your Computer and upload them from there:_
 * Click on "Styles" on the very left
 * Choose your workspace
@@ -92,7 +92,7 @@ _Alternatively:_
 * Copy the CSS files created in "Setting up the DB" into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys.
 
 
-### 4. Add Layers
+### Add Layers
 * Click on "Layer" on the very left
 * Add a new Layer
 * Choose Layer with Nameroom and Prefix
@@ -103,7 +103,7 @@ _Alternatively:_
 * Navigate to "Dimensions" Section at the very top. Under Time check the box "activate". Choose Attribute: valid_since, End Attribute: valid_until, Presentaion: List, Default value: Select in-built method to select the value.
 * Repeat those steps for all the Styles/Layers
 
-### 5. Add Group-Layer
+### Add Group-Layer
 * Click on "Group-Layer" on the very left
 * Add a new Group-Layer
 * Name it and choose your workspace
