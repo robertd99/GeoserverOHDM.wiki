@@ -105,4 +105,5 @@ _Alternatively:_
 * Click "Generate Bounds from CRS"
 * Save changes
 
+You should now be able to render your map. You can preview it in the "Layer-Preview" section on the very left.
 
