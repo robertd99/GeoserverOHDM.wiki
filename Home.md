@@ -107,3 +107,23 @@ _Alternatively:_
 
 You should now be able to render your map. You can preview it in the "Layer-Preview" section on the very left.
 
+## Configuring OpenLayers 
+To integrate the rendered pictures into your OpenLayers application and activate time sensitive rendering you need to make sure
+* your map has the correct projection: add `projection : 'EPSG:3857'` to your ol.Map and ol.View
+* configure your Layer Tile as follows: 
+<pre>
+var your_tile_name = new ol.layer.Tile({
+	source: new ol.source.TileWMS({
+		url: 'http://yourServer/geoserver/yourWorskspace/wms',
+		params: {
+			'LAYERS': 'yourWorkspace:yourGroupLayer',
+			'FORMAT': 'image/png',
+			'VERSION': '1.1.1',
+			'TIME': time,
+			'TRANSPARENT': 'true'	
+		},
+		serverType: 'geoserver'
+	})
+});
+</pre>
+The time parameter has to follow these rules: https://docs.geoserver.org/stable/en/user/services/wms/time.html
