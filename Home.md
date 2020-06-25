@@ -131,3 +131,17 @@ The time parameter has to follow these rules: https://docs.geoserver.org/stable/
 
 ## Activate Time Sensitive Cacheing
 ### Create a new Gridset
+1. Add new Gridset
+2. Name it EPSG:3857
+3. Search for the Coordinate Reference System EPSG:3857
+4. Click "Compute from maximum extent of CRS"
+5. Set tile widht and height to 256
+6. Add as many Zoom levels as you want to cache. They Scale wil compute itself automatically.
+
+### Limit Disk Quota
+This step is optional. Cacheing time sensitive can lead to huge amounts of Data so limiting the Disk Quota is advised.
+1. Click "enable Disk Quota"
+2. Chose the maximum size the cache is allowed to have
+
+### Activate Cacheing in Group-Layer
+
