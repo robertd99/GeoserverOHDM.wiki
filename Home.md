@@ -197,4 +197,7 @@ var your_tile_name = new ol.layer.Tile({
 
 If the request URL made by OpenLayers is not 256 x 256 in width in height, OpenLayers is trying to have a higher or lower PixelRatio depending on the device you are using the Application on. The corresponding BBOX and TilePixelSize do not align with the Cached GridSet.
 To make sure OpenLayers makes the correct sized tile request add `pixelRatio: 1` to your ol.Map.
+For further Troublehsooting check: https://docs.geoserver.org/stable/en/user/geowebcache/troubleshooting.html
+
+If everything works you should now receive Responses with further information. Your Response-Header `geowebcache-cache-result:` tells you your Tile was processed by the WebCache if the response is HIT. A Miss without a reason means the tile had to be rendered. If you make the same request again the Tile should be a HIT. A miss with a reason should help you and give information fix the issue.
 
