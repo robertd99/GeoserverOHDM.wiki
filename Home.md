@@ -71,12 +71,12 @@ You could configure the Server via the files in the directory. It is advised to 
 * Choose your Workspace
 * Choose any name as your DataSource
 * Set Connection Parameters as follows: <br><br>
-host: yourServerURL (usually localhost)<br>
-port: yourPGport<br>
-database: yourDBname<br>
-schema: yourSchemaName (it is important to use the geoserverrendering schema)<br>
-user: yourPGusername<br>
-passwd: yourPGpassword<br>
+host: _yourServerURL_ (usually localhost)<br>
+port: _yourPGport_<br>
+database: _yourDBname_<br>
+schema: _yourSchemaName_ (it is important to use the geoserverrendering schema)<br>
+user: _yourPGusername_<br>
+passwd: _yourPGpassword_<br>
 
 * Save the changes
 
