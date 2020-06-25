@@ -67,6 +67,7 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 * Save the changes
 ### Add a new DataStorage 
 * Click on "Data Storages" on the very left
+* Add new DataStorage
 * Choose PostGIS - PostGIS Database
 * Choose your Workspace
 * Choose any name as your DataSource
@@ -83,6 +84,7 @@ passwd: yourPGpassword<br>
 ### Add new Styles <br>
 _If you are accessing the Geoserver from a remote Computer and do not have acces to the CSS files you can download them onto your Computer and upload them from there:_
 * Click on "Styles" on the very left
+* Add a new Style
 * Choose your workspace
 * Choose CSS format in the format Dropdown Menu
 * Load a CSS Style out of the css folder created after `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` or from your remote PC, the name will fill out itself _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
@@ -91,6 +93,7 @@ _If you are accessing the Geoserver from a remote Computer and do not have acces
 _Alternatively:_
 * Copy the CSS files created after `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys. _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
 
+_Note: The names of the styles are always the same as the names of the tables. The only exception: The style for the table "my_housenumbers" is "addresses"._
 
 ### Add Layers
 * Click on "Layer" on the very left
