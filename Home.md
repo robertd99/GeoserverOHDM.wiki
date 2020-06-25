@@ -73,7 +73,7 @@ To Log in the standard username is "admin" and the standard password is "geoserv
 * Set Connection Parameters as follows: 
 * Save the changes
 
-3. Ad new Styles <br><br>
+3. Add new Styles <br><br>
 _If you are accessing the Geoserver from a remote Computer and do not have acces to the CSS files you can download them onto your Computer and upload them from there:_
 * Click on "Styles" on the very left
 * Choose your workspace
