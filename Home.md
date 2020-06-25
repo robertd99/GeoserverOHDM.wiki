@@ -28,9 +28,9 @@ dbname: berlin <br>
 schema: ohdm <br>
 
 6. Run the following commands: 
-*  `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -o _yourOSMfile.osm_ -i intermediate_parameter.txt`
-* `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -i intermediate_parameter.txt -d ohdm_parameter.txt`
-* `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
+*  `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -o <yourOSMfile.osm> -i intermediate_parameter.txt`
+* `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -i intermediate_parameter.txt -d ohdm_parameter.txt`
+* `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
 
 The geoserverrendering schema should now be filled with 12 Tables. Your directory should now have 2 more Folders named css and symbols.
 If these folders were not created or are empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources)
@@ -85,11 +85,11 @@ _If you are accessing the Geoserver from a remote Computer and do not have acces
 * Click on "Styles" on the very left
 * Choose your workspace
 * Choose CSS format in the format Dropdown Menu
-* Load a CSS Style out of the css folder created after `java -classpath _yourJDBCdriver.jar_ -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` or from your remote PC, the name will fill out itself _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
+* Load a CSS Style out of the css folder created after `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` or from your remote PC, the name will fill out itself _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
 * Save the changes 
 * Repeat these Steps for all Styles <br> <br>
 _Alternatively:_
-* Copy the CSS files created in "Setting up the DB" into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys.
+* Copy the CSS files created after `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys. _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
 
 
 ### Add Layers
