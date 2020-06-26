@@ -160,7 +160,7 @@ This step is optional. Cacheing time sensitive can lead to huge amounts of Data 
 3. Click "Enable direct integration with GeoServer WMS"
 4. Scroll down to "GridSet" Section. Add the EPSG:3857 Gridset. You can remove the others.
 5. Chose Min/Max for published and cached Zoom levels
-6. To add Time filter press on "Add Filter" and chose TIME and Regular expression
+6. To add Time filter press on "Add Filter", chose TIME and Regular expression
 7. For standard value fill in a date which will be called if the URL had no time parameter
 8. For the Regular expression fill in the following expression: `[0-9]{4}\-[0-9]{1,2}\-[0-9]{1,2}[T]{1}[0-9]{1,2}\:[0-9]{1,2}\:[0-9]{1,2}\.[0-9]{1,3}[Z]{1}` it is a simple expression which allows simple time request with `yyyy-MM-ddThh:mm:ss.SSSZ`pattern
 
