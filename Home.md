@@ -208,5 +208,5 @@ If the request URL made by OpenLayers is not 256 x 256 in width in height althou
 To make sure OpenLayers makes the correct sized tile request add `pixelRatio: 1` to your ol.Map. Make sure that for every included parameter in the URL request there is a corresponding Parameter Filter.
 For further Troubleshooting check: https://docs.geoserver.org/stable/en/user/geowebcache/troubleshooting.html
 
-If everything works you should now receive Responses with further information. Your Response-Header `geowebcache-cache-result:` tells you your Tile was processed by the WebCache if the response is HIT. A MISS without a reason means the tile had to be rendered. If you make the same request again the Tile should be a HIT. A MISS with a reason should help you and give information fix the issue.
+If everything works you should now receive Responses with further information. Your Response-Header `geowebcache-cache-result:` tells you if your Tile was processed by the WebCache. A HIT means the tile was processed by the cache. A MISS without a reason means the tile had to be rendered.The tile got cached and if you make the same request again the request should respond with a HIT. A MISS with a reason should help you and give information to fix the issue.
 
