@@ -58,7 +58,7 @@ Verify that the version number in the filename corresponds to the version of Geo
 If installation was successful, you will see a new CSS entry in the Styles editor dropdown menu.
 
 ## Geoserver Configuration
-You could configure the Server via the files in the directory. It is advised to use the Web-Interface so we will use it instead,as much as possible. To Log in the standard username is "admin" and the standard password is "geoserver".
+You could configure the Server via the files in the directory. It is advised to use the Web-Interface so we will use it instead, as much as possible. To Log in the standard username is "admin" and the standard password is "geoserver".
 ### Create a new Workspace
 * Click on "Workspaces" on the very left
 * Choose any Workspacename
