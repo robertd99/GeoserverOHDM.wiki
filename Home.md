@@ -168,7 +168,7 @@ _Note: The Cache is now activated. The Layer Preview integrated in Geoserver is 
 
 ### Configuring OpenLayers
 To allow for cacheing and accesing the cache with a request, the GridSets of your OpenLayers and the Cache have to align.
-We configured the cache to have a height x width of 256x256 with the Gridset EPSG:3857. To make sure the OpenLayer request aligns with that configuration add the following lines of code to your Tile script:
+We configured the cache to have a height x width of 256x256 with the Gridset EPSG:3857. To make sure the OpenLayer request aligns with that configuration we create our own GridSet with the wanted amount of ZoomLevels. Add the following lines of code to your ol.Tile script:
 <pre>
 var projExtent = ol.proj.get('EPSG:3857').getExtent();
 var startResolution = ol.extent.getWidth(projExtent) / 256; 
