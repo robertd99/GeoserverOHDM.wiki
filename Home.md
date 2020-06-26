@@ -146,7 +146,7 @@ The time parameter has to follow these rules: https://docs.geoserver.org/stable/
 4. Search for the Coordinate Reference System EPSG:3857
 5. Click "Compute from maximum extent of CRS"
 6. Set tile widht and height to 256
-7. Add as many Zoom levels as you want to cache. They Scale wil compute itself automatically.
+7. Add as many Zoom Levels as you want to cache. The corresponding Zoom scale will compute itself automatically.
 
 ### Limit Disk Quota
 This step is optional. Cacheing time sensitive can lead to huge amounts of Data so limiting the Disk Quota is advised.
