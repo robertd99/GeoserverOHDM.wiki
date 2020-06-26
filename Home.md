@@ -204,7 +204,7 @@ var your_tile_name = new ol.layer.Tile({
 });
 </pre>
 
-If the request URL made by OpenLayers is not 256 x 256 in width in height, OpenLayers is trying to have a higher or lower PixelRatio depending on the device you are using the Application on. The corresponding BBOX and TilePixelSize do not align with the Cached GridSet.
+If the request URL made by OpenLayers is not 256 x 256 in width in height although you configured your own Gridset like above, OpenLayers is trying to have a higher or lower PixelRatio depending on the device you are using the Application on. This results in a missalignment of the corresponding BBOX and pixel tile size with the Cached GridSet.
 To make sure OpenLayers makes the correct sized tile request add `pixelRatio: 1` to your ol.Map. Make sure that for every included parameter in the URL request there is a corresponding Parameter Filter.
 For further Troublehsooting check: https://docs.geoserver.org/stable/en/user/geowebcache/troubleshooting.html
 
