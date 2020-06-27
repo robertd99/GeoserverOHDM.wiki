@@ -9,7 +9,7 @@ GeoServer is an open source server for sharing geospatial data. This Wiki is a g
 These steps are needed to create a database out of osm files with which we can work with.
 We recommend putting all files in the same directory
 1. Create the schemas "intermediate", "ohdm" and "geoserverrendering" [you can name them however you want but for demonstration purposes we use those]
-2. Download the latest Version of the OHDMConverterTool [https://github.com/OpenHistoricalDataMap/OSMImportUpdate](https://github.com/OpenHistoricalDataMap/OSMImportUpdate)
+2. Download the latest Version of the OSMImportUpdate [https://github.com/OpenHistoricalDataMap/OSMImportUpdate](https://github.com/OpenHistoricalDataMap/OSMImportUpdate)
 3. Download any OSM File which you want to convert
 4. Create the files "intermediate_parameter.txt", "ohdm_parameter.txt" and "geoserverrendering_parameter.txt" <br>
 5. Configurate the parameter files as shown: <br> <br>
@@ -28,9 +28,9 @@ dbname: berlin <br>
 schema: ohdm <br>
 
 6. Run the following commands: 
-*  `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -o <yourOSMfile.osm> -i intermediate_parameter.txt`
-* `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -i intermediate_parameter.txt -d ohdm_parameter.txt`
-* `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
+*  `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -o <yourOSMfile.osm> -i intermediate_parameter.txt`
+* `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -i intermediate_parameter.txt -d ohdm_parameter.txt`
+* `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
 
 The geoserverrendering schema should now be filled with 12 Tables. Your directory should now have 2 more Folders named css and symbols.
 If these folders were not created or are empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources).
@@ -86,11 +86,11 @@ _If you are accessing the Geoserver from a remote Computer and do not have acces
 * Add a new Style
 * Choose your workspace
 * Choose CSS format in the format Dropdown Menu
-* Load a CSS Style out of the css folder created after `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` or from your remote PC, the name will fill out itself _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
+* Load a CSS Style out of the css folder created after `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` or from your remote PC, the name will fill out itself _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
 * Save the changes 
 * Repeat these Steps for all Styles <br> <br>
 _Alternatively:_
-* Copy the CSS files created after `java -classpath <yourJDBCdriver.jar> -jar OHDMConverterTool.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys. _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
+* Copy the CSS files created after `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys. _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
 
 _Note: The names of the styles are always the same as the names of the tables. The only exception: The style for the table "my_housenumbers" is "addresses"._
 
