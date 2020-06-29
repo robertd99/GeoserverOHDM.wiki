@@ -33,7 +33,7 @@ schema: ohdm <br>
 * `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
 
 The geoserverrendering schema should now be filled with 12 Tables. Your directory should now have 2 more Folders named css and symbols.
-If these folders were not created or are empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources).
+If these folders were not created or are empty you can download them seperately [https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources).
 
 
 ## Setting up Geoserver
@@ -86,11 +86,11 @@ _If you are accessing the Geoserver from a remote Computer and do not have acces
 * Add a new Style
 * Choose your workspace
 * Choose CSS format in the format Dropdown Menu
-* Load a CSS Style out of the css folder created after `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` or from your remote PC, the name will fill out itself _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
+* Load a CSS Style out of the css folder created after `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` or from your remote PC, the name will fill out itself _(if the css folder is empty you can download them seperately [https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources))_
 * Save the changes 
 * Repeat these Steps for all Styles <br> <br>
 _Alternatively:_
-* Copy the CSS files created after `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys. _(if the css folder is empty you can download them seperately [https://github.com/teceP/OSMImportUpdateGeoserverResources](https://github.com/teceP/OSMImportUpdateGeoserverResources))_
+* Copy the CSS files created after `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys. _(if the css folder is empty you can download them seperately [https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources))_
 
 _Note: The names of the styles are always the same as the names of the tables. The only exception: The style for the table "my_housenumbers" is "addresses"._
 
