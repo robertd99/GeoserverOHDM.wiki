@@ -33,7 +33,7 @@ schema: ohdm <br>
 * `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
 
 The geoserverrendering schema should now be filled with 12 Tables. Your directory should now have 2 more Folders named css and symbols.
-If these folders were not created or are empty you can download them seperately [https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources).
+If these folders were not created or are empty you can download them seperately [https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources). <br>
 _Note: for the folders to be filled correctly the jar is required to have the name OSMImportUpdate.jar. Otherwise the programm can not find the css and symbols to copy that into the corresponding folders._
 
 
