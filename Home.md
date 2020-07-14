@@ -1,7 +1,7 @@
 <h1>Geoserver for OHDM</h1>
 GeoServer is an open source server for sharing geospatial data. This Wiki is a guide on how to set up your database, configure Geoserver and OpenLayers for use with time sensitive rendering and cacheing for OHDM. <br><br>
 
-Since the native Geoserver styles used for rendering are not able to work with time sensitive data, this project uses CSS-Styles provided by Geosolutions. These CSS-Styles allow for time sensitive rendering and cacheing via valid_since and valid_until columns. Those Styles require a certain Database-structure. In this guide we will integrate these CSS-Files and convert the OHDM-Database into a for the CSS-Styles usable Database.
+Since the native Geoserver styles used for rendering are not able to work with time sensitive data, this project uses CSS-Styles provided by Geosolutions. These CSS-Styles allow for time sensitive rendering and cacheing via valid_since and valid_until columns. Those Styles require a certain Database-structure. In this guide we will integrate these CSS-Files, convert the OHDM-Database into a for the CSS-Styles usable Database and configure Geoserver and OpenLayers correctly. 
 
 ## Requirements
 * [Postgis Database](https://postgis.net/)
