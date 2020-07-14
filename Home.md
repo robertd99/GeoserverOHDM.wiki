@@ -31,8 +31,12 @@ schema: ohdm <br>
 
 6. Run the following commands: 
 *  `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -o <yourOSMfile.osm> -i intermediate_parameter.txt`
+_converts your OSM file into a Intermediate DB_
 * `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -i intermediate_parameter.txt -d ohdm_parameter.txt`
+_converts your intermediate DB into a OHDM DB_
 * `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt`
+_converts your OHDM DB into the for the CSS Styles usable Geoserverrendering DB_
+
 
 The geoserverrendering schema should now be filled with 12 Tables. Your directory should now have 2 more Folders named css and symbols.
 If these folders were not created or are empty you can download them seperately [https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources). <br>
