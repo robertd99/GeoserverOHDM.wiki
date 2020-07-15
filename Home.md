@@ -9,7 +9,7 @@ Since the native Geoserver styles used for rendering are not able to work with t
 
 ## Setting up the DB
 These steps are needed to create a database out of osm files with which we can work with.
-We recommend putting all files in the same directory
+We recommend putting all files in the same directory.
 1. Create the schemas "intermediate", "ohdm" and "geoserverrendering" [you can name them however you want but for demonstration purposes we use those]
 2. Download the latest Version of the OSMImportUpdate [https://github.com/OpenHistoricalDataMap/OSMImportUpdate](https://github.com/OpenHistoricalDataMap/OSMImportUpdate)
 3. Download any OSM File which you want to convert
