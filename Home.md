@@ -59,6 +59,7 @@ you may need to make yourself the owner of the directory with `sudo chown -R USE
 _Note: If the "Address is already in use" Exception is thrown the standard Jetty port 8080 is already in use. Change it by navigating to the /geoserverver directory and edit the start.ini file with `nano start.ini`. Now search the Port 8080 and change it to a open Port_.
 
 ### Installing the Geoserver CSS extension
+Geoserver can't natively render with CSS styles, which in this project define the rendering of the data. This step will add the CSS extension to our Geoserver.
 1. Download the Geoserver CSS extension [https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip](https://build.geoserver.org/geoserver/master/ext-latest/geoserver-2.18-SNAPSHOT-css-plugin.zip) <br>
 Verify that the version number in the filename corresponds to the version of Geoserver you are running 
 2. Extract the contents of the archive into the WEB-INF/lib directory in Geoserver. Make sure do not create any sub-directories during the extraction process.
@@ -73,6 +74,7 @@ You could configure the Server via the files in the directory. It is advised to 
 * nameroom URI: http://geoserver.org/yourWorkspacename
 * Save the changes
 ### Add a new DataStorage 
+DataStorages tell Geoserver where your Data is stored. Geoserver needs to access your Postgres Database. This step establishes the connection between those two. The Data out of the DataStorage is then associated with the workspace. 
 * Click on "Data Storages" on the very left
 * Add new DataStorage
 * Choose PostGIS - PostGIS Database
@@ -89,6 +91,7 @@ passwd: _yourPGpassword_<br>
 * Save the changes
 
 ### Add new Styles <br>
+Styles configures how to render the Data. Since our project uses CSS Styles and Geoserver doesn't natively support them we need to add them first before we can use them.
 _If you are accessing the Geoserver from a remote Computer and do not have acces to the CSS files you can download them onto your Computer and upload them from there:_
 * Click on "Styles" on the very left
 * Add a new Style
@@ -103,9 +106,10 @@ _Alternatively:_
 _Note: The names of the styles are always the same as the names of the tables. The only exception: The style for the table "my_housenumbers" is "addresses"._
 
 ### Add Layers
+Layers "combine" the data stored in your workspaces DataStorage with the Styles used for rendering. We need to tell a Layer which Style uses which Data. A Layer will automatically use the Data of the workspace they are created in. A CSS-Style which only procceses "roads" will make the Layer only render roads.
 * Click on "Layer" on the very left
-* Add a new Layer
-* Choose Layer with Nameroom and Prefix
+* CLick "Add a new Layer"
+* Choose the Layer with Nameroom and Prefix which you want to publish
 * Choose a not yet published Style
 * In "Data" Section scroll down to "Coordinate Reference System" Section. Make sure it its EPSG:3857, if not make sure you added the correct DB in step "2. Add a new DataStorage". If it still is not showing the correct Reference System setting up the Database in step "Setting up th DB" went wrong.
 * Scroll down to "Bounding Boxes" Section. Click "Compute from SRS" (might be CRS instead). After that click "Compute from native Bounds".
@@ -114,6 +118,7 @@ _Note: The names of the styles are always the same as the names of the tables. T
 * Repeat those steps for all the Styles/Layers
 
 ### Add Group-Layer
+A Group-Layer simply combines multiple Layers into one. Instead of a "roads" Layer only being able to render roads and a "buildings" Layer only being able to render buildings, the Group-Layer renders all Layers within it to a single picture.
 * Click on "Group-Layer" on the very left
 * Add a new Group-Layer
 * Name it and choose your workspace
