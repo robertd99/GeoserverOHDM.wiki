@@ -29,6 +29,7 @@ pwd: 1234 <br>
 dbname: berlin <br>
 schema: ohdm <br>
 
+
 6. Run the following commands in this exact order: 
 *  `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -o <yourOSMfile.osm> -i intermediate_parameter.txt`
 _converts your OSM file into a Intermediate DB_
