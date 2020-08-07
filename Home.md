@@ -100,8 +100,7 @@ _If you are accessing the Geoserver from a remote Computer and do not have acces
 * Load a CSS Style out of the css folder created after `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` or from your remote PC, the name will fill out itself _(if the css folder is empty you can download them seperately [https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources))_
 * Save the changes 
 * Repeat these Steps for all Styles <br> <br>
-_Alternatively:_
-* Copy the CSS files created after `java -classpath <yourJDBCdriver.jar> -jar OSMImportUpdate.jar -d ohdm_parameter.txt -g geoserverrendering_parameter.txt` into /geoserver/data_dir/workspaces/yourWorkspace/styles, make sure to create no sub-directorys. _(if the css folder is empty you can download them seperately [https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources](https://github.com/OpenHistoricalDataMap/OSMImportUpdate/tree/master/src/ohdm2geoserverrendering/resources))_
+
 
 _Note: The names of the styles are always the same as the names of the tables. The only exception: The style for the table "my_housenumbers" is "addresses"._
 
